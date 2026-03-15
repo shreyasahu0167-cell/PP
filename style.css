@@ -1,0 +1,56 @@
+body{
+margin:0;
+overflow:hidden;
+font-family: 'Poppins', sans-serif;
+background:#05051a;
+color:white;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+}
+
+#ui{
+position:absolute;
+top:20px;
+left:50%;
+transform:translateX(-50%);
+text-align:center;
+}
+
+.title{
+font-size:28px;
+color:#c8b6ff;
+text-shadow:0 0 20px #b48cff;
+}
+
+.nav button{
+
+margin:8px;
+padding:10px 18px;
+
+background:rgba(255,255,255,0.1);
+
+backdrop-filter: blur(10px);
+
+border:1px solid rgba(255,255,255,0.2);
+
+border-radius:10px;
+
+color:white;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+.nav button:hover{
+
+background:rgba(180,140,255,0.4);
+
+box-shadow:0 0 10px #b48cff;
+
+}
